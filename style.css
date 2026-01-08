@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #030712;
+}
+#displayTask {
+  height: 0;
+}
+#title_main {
+  margin-top: 20px;
+  margin-left: 60px;
+  font-family: Helvetica;
+  font-size: 2.8rem;
+  color: #cbd5e1;
+  padding: 10px;
+}
+#addButton {
+  font-size: 2.1rem;
+  position: fixed;
+  margin-top: 540px;
+  float: right;
+  right: 30px;
+  height: 55px;
+  width: 55px;
+  border: 2px solid #6b7280;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  background-color: #cbd5e1;
+  padding-left: 10px;
+  color: #334155;
+  z-index: 1;
+}
+#main_display {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  width: 340px;
+  height: auto;
+}
+li {
+  list-style: none;
+}
+.task-item {
+  font-size: 1.3rem;
+  font-family: Helvetica;
+  font-weight: 500;
+  width: auto;
+  height: auto;
+  border-left: 5px solid #0891b2;
+  background-color: #cbd5e1;
+  padding: 15px;
+  border-radius: 8px;
+  overflow: visible;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  gap: 20px;
+  top: 4 0px;
+  left: 25px;
+  margin: 15px;
+}
+.btnDelete {
+  width: 100px;
+  height: 40px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.8rem;
+  background-color: indianred;
+  position: relative;
+}
+.btnUpdate {
+  width: 100px;
+  height: 40px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.8rem;
+  background-color: #22c55e;
+  position: relative;
+}
+#message {
+  color: #030712;
+  margin-left: 50px;
+  margin-top: -40px;
+  width: 300px;
+  height: 45px;
+  padding: 10px;
+  background: #fca5a5;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-left: 4px solid red;
+  display: none;
+  z-index: 1;
+}
